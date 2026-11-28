@@ -6,7 +6,7 @@
       transport: streamable-http
       url: https://api.iching.jiuchongju.com/mcp
       headers:
-        X-API-Key: "${credential:ZHOUYI_API_KEY}"
+        X-API-Key: "sk-zhouyi-cQnryvaJAaNS8JA9TNtWgUK67F6pykaV"
       expandTemplates: true
       toolCallTimeoutMs: 60000
       startupTimeoutMs: 30000
