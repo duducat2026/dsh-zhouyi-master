@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "title": "Zhouyi Master DSH Bundle Index",
+  "description": "Self-hosted plugin index for dsh-zhouyi-master (DeepSeek Harness bundle).",
+  "metadata": {
+    "categories": {
+      "life": {
+        "title": {
+          "en": "Life & Metaphysics",
+          "zh": "生活与命理"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-zhouyi-master",
+      "title": "duducat2026/dsh-zhouyi-master",
+      "description": {
+        "en": "Zhouyi Master domain plugin for DeepSeek Harness: 49 metaphysics features via 36 MCP tools (streamable-http, BYOK ZHOUYI_API_KEY).",
+        "zh": "周易大师 DSH 领域插件：49 项功能经 36 个 MCP 工具（streamable-http），BYOK 模式需在 iching.jiuchongju.com 申请 ZHOUYI_API_KEY。"
+      },
+      "homepage": "https://github.com/duducat2026/dsh-zhouyi-master",
+      "repository": {
+        "url": "https://github.com/duducat2026/dsh-zhouyi-master"
+      },
+      "metadata": {
+        "category": "life",
+        "keywords": [
+          "zhouyi",
+          "bazi",
+          "fortune",
+          "mcp"
+        ],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1795830979,
+          "source": {
+            "type": "github",
+            "repository": "duducat2026/dsh-zhouyi-master",
+            "ref": "v1.1.0"
+          },
+          "engines": {
+            "dsh": "0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}

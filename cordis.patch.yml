@@ -1,0 +1,28 @@
+- insert:
+  - id: zhouyi-master-mcp-client
+    name: '@deepseek-ai/dsh-mcp-client'
+    config:
+      serverName: zhouyi-master
+      transport: streamable-http
+      url: https://api.iching.jiuchongju.com/mcp
+      headers:
+        X-API-Key: "${credential:ZHOUYI_API_KEY}"
+      expandTemplates: true
+      toolCallTimeoutMs: 60000
+      startupTimeoutMs: 30000
+      closeTimeoutMs: 5000
+      failOnStartupError: false
+      reconnect:
+        enabled: true
+        initialDelayMs: 1000
+        maxDelayMs: 30000
+        maxAttempts: 10
+  - id: zhouyi-master-skill-filesystem
+    name: '@deepseek-ai/dsh-skill-filesystem'
+    config:
+      providerName: zhouyi-master-dsh-filesystem
+      includeDefaultRoots: false
+      watch: false
+      watchFollowSymlinks: false
+      customSkillDirs:
+        - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('dsh-zhouyi-master/package.json')), 'skills')
