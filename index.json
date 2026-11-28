@@ -37,15 +37,13 @@
       },
       "versions": [
         {
-          "version": "1.1.0",
-          "publishTimestamp": 1795830979,
+          "version": "1.1.1",
+          "publishTimestamp": 1795835723,
           "source": {
-            "type": "github",
-            "repository": "duducat2026/dsh-zhouyi-master",
-            "ref": "v1.1.0"
+            "type": "npm"
           },
           "engines": {
-            "dsh": "0.2.2-rc.5"
+            "dsh": ">=0.2.2-rc.5"
           }
         }
       ]

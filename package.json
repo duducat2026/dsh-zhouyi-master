@@ -1,13 +1,25 @@
 {
   "name": "dsh-zhouyi-master",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "周易大师领域能力：49 项功能与 36 个 MCP 工具",
   "type": "module",
   "private": false,
   "license": "MIT",
-  "exports": { "./package.json": "./package.json" },
-  "files": ["cordis.patch.yml", "README.md", "LICENSE", "artifact-manifest.json", "skills"],
-  "dsh": { "bundle": { "patch": "cordis.patch.yml" } },
+  "exports": {
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "artifact-manifest.json",
+    "skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  },
   "engines": {
     "dsh": "0.2.2-rc.5",
     "node": ">=24.9.0"
@@ -15,5 +27,10 @@
   "dependencies": {
     "@deepseek-ai/dsh-mcp-client": "0.2.2-rc.5",
     "@deepseek-ai/dsh-skill-filesystem": "0.2.2-rc.5"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duducat2026/dsh-zhouyi-master.git"
+  },
+  "homepage": "https://github.com/duducat2026/dsh-zhouyi-master#readme"
 }
